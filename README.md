@@ -126,13 +126,17 @@ SelectKBest with ANOVA F-test was used to reduce dimensionality from **55 featur
 
 ## Model Files
 
-The trained model and preprocessing components are saved as:
+The trained model and preprocessing artifacts are generated within the notebook and therefore are not included in this repository due to file size limitations.
+
+Generated files:
 
 ```text
 forest_cover_model.pkl
 scaler.pkl
 feature_selector.pkl
 ```
+
+These files can be recreated by executing the notebook.
 
 ---
 
